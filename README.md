@@ -163,3 +163,21 @@ sample.bin_merged.pdf
 ## 備註
 
 目前這個工具是單檔 Python GUI 程式，沒有另外打包成 `.exe`。如果之後需要，我可以再把它包成可直接雙擊啟動的版本。
+
+## 下載 EXE
+
+這個 repo 已加入 GitHub Actions 自動打包流程。每次推送到 `main`，或手動執行 workflow 後，GitHub 都會產生 Windows `.exe`。
+
+下載方式：
+
+1. 打開 GitHub 專案頁面
+2. 進入 `Actions`
+3. 點選 `Build Windows EXE`
+4. 打開成功的 workflow run
+5. 在頁面下方 `Artifacts` 下載 `pdf-split-merger-exe`
+
+解壓縮後會得到：
+
+```text
+pdf-split-merger.exe
+```
